@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Iced matcha latte in exact grams, layered green over white.
 const entry = [
   "4-60-160 Iced Matcha Latte",
   "4g ceremonial matcha, 60g water at 75°C, 160g cold milk, 10g sugar, 110g ice.",
